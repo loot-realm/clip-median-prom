@@ -1,0 +1,1 @@
+Reads gzipped clipboard history logs, deduplicates adjacent entries, computes a moving median payload size window, and formats Prometheus metrics.
